@@ -1,10 +1,114 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  padding: 40px;
+  background-color: white;
+  color: #333;
+}
+
+/* === Question Block === */
+.question-block {
+  border-left: 4px solid #ccc;
+  padding-left: 15px;
+  margin-bottom: 30px;
+}
+
+.question-block p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.question-block .author {
+  font-style: italic;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* === Answer Block === */
+.answer-block {
+  background-color: #fff9d6;
+  border-left: 4px solid #ccc;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.answer-block p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.answer-block .author {
+  font-style: italic;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* === Links === */
+a {
+  display: inline-block;
+  margin-top: 30px;
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* === Headings === */
+h1 {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* === Form Styles === */
+form {
+  display: flex;
+  flex-direction: column; /* Label au-dessus de l'input */
+  width: 600px;
+  max-width: 100%;
+  gap: 10px;
+}
+
+label {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.input-group {
+  display: flex; /* Champ texte et bouton côte à côte */
+  width: 100%;
+}
+
+input[type="text"] {
+  flex: 1; /* Prend toute la largeur disponible */
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+input[type="submit"] {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 1px solid #007bff;
+  background-color: #007bff;
+  color: white;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+input[type="submit"]:hover {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
